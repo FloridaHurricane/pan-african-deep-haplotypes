@@ -1,0 +1,5 @@
+model_id	description	n_blocks	hom_den	hom_vin	hom_block_ratio	dip_den	dip_vin	dip_block_ratio	site_hom_ratio	site_dip_ratio	all_afr_dip_ratio	den_het_sites	vin_het_sites
+A_symmetric	Symmetric archaic Ne (Ne=3,000 all archaics)	7776	273	305	0.895	303	367	0.826	0.999	0.979	1.036	8470	8174
+B_realistic_Ne	Realistic archaic Ne asymmetry (Den=5,000; Vin=1,500; Alt=1,200)	7693	290	257	1.128	405	254	1.594	1.046	1.33	1.355	20323	3107
+C_hum_to_nea_5pct	Realistic Ne + 5% early H. sapiens -> Neanderthal gene flow (200 ka)	7747	287	282	1.018	393	303	1.297	1.067	1.321	1.182	19679	7498
+D_hum_to_nea_15pct	Realistic Ne + 15% early H. sapiens -> Neanderthal gene flow (200 ka)	7768	330	258	1.279	488	312	1.564	1.278	1.423	0.978	18904	15399

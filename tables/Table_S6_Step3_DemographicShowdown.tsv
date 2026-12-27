@@ -1,0 +1,8 @@
+model_id	description	n_blocks	per_100Mb	med_kb	mean_kb	p90_kb	max_kb	pct_ge_100kb	med_cM	med_ndef
+Empirical_REAL_DEEP	Empirical deep haplotypes (Phase 3 uncensored, >=30 SNPs & >=0.80 SNPs/kb)	35	35.0	32.9	48.8	99.0	248.4	11.4	0.0207	50.0
+Panmictic_ILS	Panmictic Africa ILS (Ne=25,000)	577	240.4	39.1	43.7	67.3	162.7	3.3	0.0145	41.0
+Weak_Stems_low_m	Weakly structured African stems (1.2 Ma split, low migration m=2e-5)	420	175.0	47.1	57.8	98.8	379.3	9.5	0.0185	46.0
+Weak_Stems_mid_m	Weakly structured African stems (1.2 Ma split, moderate migration m=1e-4)	331	137.9	41.9	49.7	77.3	300.0	5.1	0.015	42.0
+Ghost_pulse_250ka	African ghost pulse (5% at 250 ka, 1.3 Ma split)	443	184.6	41.6	49.5	83.2	206.3	5.9	0.0163	42.0
+Ghost_pulse_120ka	African ghost pulse (5% at 120 ka, 1.3 Ma split)	607	252.9	48.1	62.3	108.3	385.0	13.0	0.025	48.0
+Ghost_pulse_60ka	African ghost pulse (5% at 60 ka, 1.3 Ma split)	672	280.0	70.2	92.0	191.7	399.2	28.7	0.0397	66.5
